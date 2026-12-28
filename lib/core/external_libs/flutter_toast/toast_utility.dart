@@ -1,6 +1,7 @@
 // toast_utility.dart
 import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
+import 'package:flutter_seed/flutter_seed_app.dart';
+
 import 'custom_toast.dart';
 import 'debouncer.dart';
 
@@ -17,18 +18,23 @@ class ToastUtility {
     double yOffset = 50.0,
   }) {
     _debouncer.run(() {
-      Get.showOverlay(
-        opacity: 0,
-        loadingWidget: CustomToast(
+      final overlay = FlutterSeedApp.navigatorKey.currentState?.overlay;
+      if (overlay == null || !overlay.mounted) return;
+
+      late final OverlayEntry entry;
+      entry = OverlayEntry(
+        builder: (_) => CustomToast(
           message: message,
           duration: duration,
           xOffset: xOffset,
           yOffset: yOffset,
+          onDismissed: () {
+            entry.remove();
+            entry.dispose();
+          },
         ),
-        asyncFunction: () async {
-          await Future.delayed(duration + const Duration(milliseconds: 300));
-        },
       );
+      overlay.insert(entry);
     });
   }
 

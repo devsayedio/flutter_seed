@@ -5,6 +5,7 @@ import 'package:flutter_seed/core/utility/extensions.dart';
 
 class CustomToast extends StatefulWidget {
   final String message;
+  final VoidCallback? onDismissed;
   final Duration duration;
 
   final double xOffset;
@@ -13,6 +14,7 @@ class CustomToast extends StatefulWidget {
   const CustomToast({
     super.key,
     required this.message,
+    this.onDismissed,
     this.duration = const Duration(seconds: 2),
     this.xOffset = 0.0,
     this.yOffset = 50.0,
@@ -49,7 +51,7 @@ class CustomToastState extends State<CustomToast>
       if (mounted) {
         _animationController.reverse().then((value) {
           if (mounted) {
-            Overlay.of(context).setState(() {});
+            widget.onDismissed?.call();
           }
         });
       }
@@ -88,25 +90,27 @@ class CustomToastState extends State<CustomToast>
       left: widget.xOffset,
       bottom: widget.yOffset,
       right: widget.xOffset,
-      child: SlideTransition(
-        position: _offsetAnimation,
-        child: Center(
-          child: Material(
-            color: Colors.transparent,
-            child: Padding(
-              padding: EdgeInsets.symmetric(horizontal: twentyPx),
-              child: Container(
-                padding: EdgeInsets.symmetric(
-                  horizontal: twentyPx,
-                  vertical: tenPx,
-                ),
-                decoration: BoxDecoration(
-                  color: theme.primaryColor,
-                  borderRadius: BorderRadius.circular(twentyFourPx),
-                ),
-                child: Text(
-                  widget.message,
-                  style: TextStyle(color: context.color.whiteColor),
+      child: IgnorePointer(
+        child: SlideTransition(
+          position: _offsetAnimation,
+          child: Center(
+            child: Material(
+              color: Colors.transparent,
+              child: Padding(
+                padding: EdgeInsets.symmetric(horizontal: twentyPx),
+                child: Container(
+                  padding: EdgeInsets.symmetric(
+                    horizontal: twentyPx,
+                    vertical: tenPx,
+                  ),
+                  decoration: BoxDecoration(
+                    color: theme.primaryColor,
+                    borderRadius: BorderRadius.circular(twentyFourPx),
+                  ),
+                  child: Text(
+                    widget.message,
+                    style: TextStyle(color: context.color.whiteColor),
+                  ),
                 ),
               ),
             ),
