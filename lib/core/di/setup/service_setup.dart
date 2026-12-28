@@ -2,12 +2,12 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 import 'package:get_it/get_it.dart';
-import 'package:initial_project/core/di/setup/setup_module.dart';
-import 'package:initial_project/core/utility/trial_utility.dart';
-import 'package:initial_project/core/services/backend_as_a_service.dart';
-import 'package:initial_project/core/services/local_cache_service.dart';
-import 'package:initial_project/core/services/time_service.dart';
-import 'package:initial_project/core/base/base_export.dart';
+import 'package:flutter_seed/core/di/setup/setup_module.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
+import 'package:flutter_seed/core/services/backend_as_a_service.dart';
+import 'package:flutter_seed/core/services/local_cache_service.dart';
+import 'package:flutter_seed/core/services/time_service.dart';
+import 'package:flutter_seed/core/base/base_export.dart';
 
 class ServiceSetup implements SetupModule {
   final GetIt _serviceLocator;

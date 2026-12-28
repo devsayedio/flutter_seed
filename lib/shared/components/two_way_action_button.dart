@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/shared/components/submit_button.dart';
+import 'package:flutter_seed/shared/components/submit_button.dart';
 
 class TwoWayActionButton extends StatelessWidget {
   const TwoWayActionButton({

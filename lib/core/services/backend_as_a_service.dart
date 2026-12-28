@@ -2,8 +2,8 @@ import 'dart:async';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:initial_project/core/utility/logger_utility.dart';
-import 'package:initial_project/core/utility/trial_utility.dart';
+import 'package:flutter_seed/core/utility/logger_utility.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
 import 'package:synchronized/synchronized.dart';
 
 /// By separating the Firebase code into its own class, we can make it easier to

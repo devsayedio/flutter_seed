@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/config/app_screen.dart';
-import 'package:initial_project/core/external_libs/flutter_animated_dialog/src/animated_dialog.dart';
-import 'package:initial_project/core/static/ui_const.dart';
-import 'package:initial_project/core/utility/extensions.dart';
-import 'package:initial_project/shared/components/two_way_action_button.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
+import 'package:flutter_seed/core/external_libs/flutter_animated_dialog/src/animated_dialog.dart';
+import 'package:flutter_seed/core/static/ui_const.dart';
+import 'package:flutter_seed/core/utility/extensions.dart';
+import 'package:flutter_seed/shared/components/two_way_action_button.dart';
 
 class RemoveDialog extends StatelessWidget {
   const RemoveDialog({super.key, required this.title, required this.onRemove});

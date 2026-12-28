@@ -1,4 +1,4 @@
-import 'package:initial_project/core/utility/utility_export.dart';
+import 'package:flutter_seed/core/utility/utility_export.dart';
 
 Future<bool> checkInternetConnection() async {
   final bool? isConnected = await catchAndReturnFuture(() async {

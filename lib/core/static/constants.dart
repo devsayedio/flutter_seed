@@ -1,7 +1,7 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
 
-const String packageName = "com.oratiq.initial_project";
+const String packageName = "com.example.flutter_seed";
 const String appStoreAppId = "1324615850";
 
 const String playStoreUrl =

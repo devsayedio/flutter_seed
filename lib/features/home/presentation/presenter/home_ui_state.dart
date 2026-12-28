@@ -1,4 +1,4 @@
-import 'package:initial_project/core/base/base_ui_state.dart';
+import 'package:flutter_seed/core/base/base_ui_state.dart';
 
 class HomeUiState extends BaseUiState {
   const HomeUiState({required super.isLoading, required super.userMessage});

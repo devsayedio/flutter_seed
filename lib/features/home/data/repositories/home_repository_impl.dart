@@ -1,3 +1,3 @@
-import 'package:initial_project/features/home/domain/repositories/home_repository.dart';
+import 'package:flutter_seed/features/home/domain/repositories/home_repository.dart';
 
 class HomeRepositoryImpl implements HomeRepository {}

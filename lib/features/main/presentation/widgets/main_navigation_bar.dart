@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/config/app_screen.dart';
-import 'package:initial_project/core/static/svg_path.dart';
-import 'package:initial_project/core/utility/extensions.dart';
-import 'package:initial_project/features/main/presentation/widgets/nav_destination_item.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
+import 'package:flutter_seed/core/static/svg_path.dart';
+import 'package:flutter_seed/core/utility/extensions.dart';
+import 'package:flutter_seed/features/main/presentation/widgets/nav_destination_item.dart';
 
 class MainNavigationBar extends StatelessWidget {
   const MainNavigationBar({

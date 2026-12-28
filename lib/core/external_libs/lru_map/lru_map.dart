@@ -1,6 +1,6 @@
 import 'dart:collection';
 
-import 'package:initial_project/core/external_libs/lru_map/generating_iterable.dart';
+import 'package:flutter_seed/core/external_libs/lru_map/generating_iterable.dart';
 
 abstract class LruMap<K, V> implements Map<K, V> {
   factory LruMap({int? maximumSize}) = LinkedLruHashMap<K, V>;

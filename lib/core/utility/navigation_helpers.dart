@@ -1,7 +1,7 @@
 import 'package:flutter/services.dart';
-import 'package:initial_project/core/external_libs/flutter_toast/toast_utility.dart';
-import 'package:initial_project/core/utility/number_utility.dart';
-import 'package:initial_project/core/utility/trial_utility.dart';
+import 'package:flutter_seed/core/external_libs/flutter_toast/toast_utility.dart';
+import 'package:flutter_seed/core/utility/number_utility.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
 import 'package:share_plus/share_plus.dart';
 
 Future<void> showMessage({String? message}) async {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/external_libs/loading_animation/ink_drop_loading_animation.dart';
+import 'package:flutter_seed/core/external_libs/loading_animation/ink_drop_loading_animation.dart';
 
 class LoadingIndicator extends StatelessWidget {
   const LoadingIndicator({

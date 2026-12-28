@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/features/main/presentation/presenter/main_presenter.dart';
+import 'package:flutter_seed/features/main/presentation/presenter/main_presenter.dart';
 
 class DoubleTapBackToExitApp extends StatelessWidget {
   const DoubleTapBackToExitApp({

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/config/app_color.dart';
+import 'package:flutter_seed/core/config/app_color.dart';
 
 class AppThemeColor extends ThemeExtension<AppThemeColor> {
   // Existing properties

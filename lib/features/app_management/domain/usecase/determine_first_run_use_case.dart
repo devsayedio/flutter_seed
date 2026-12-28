@@ -1,5 +1,5 @@
-import 'package:initial_project/core/base/base_use_case.dart';
-import 'package:initial_project/features/app_management/domain/repositories/app_management_repository.dart';
+import 'package:flutter_seed/core/base/base_use_case.dart';
+import 'package:flutter_seed/features/app_management/domain/repositories/app_management_repository.dart';
 
 class DetermineFirstRunUseCase extends BaseUseCase<bool> {
   DetermineFirstRunUseCase(

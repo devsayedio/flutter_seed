@@ -1,8 +1,8 @@
-import 'package:initial_project/core/services/app_info_service.dart';
-import 'package:initial_project/core/services/device_service.dart';
-import 'package:initial_project/core/services/launcher_service.dart';
-import 'package:initial_project/core/static/constants.dart';
-import 'package:initial_project/core/utility/utility_export.dart';
+import 'package:flutter_seed/core/services/app_info_service.dart';
+import 'package:flutter_seed/core/services/device_service.dart';
+import 'package:flutter_seed/core/services/launcher_service.dart';
+import 'package:flutter_seed/core/static/constants.dart';
+import 'package:flutter_seed/core/utility/utility_export.dart';
 
 Future<String> getEmailBody() async {
   final String reportInfo = await getDeviceInfo();

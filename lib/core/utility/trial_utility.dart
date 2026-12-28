@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:initial_project/core/static/constants.dart';
+import 'package:flutter_seed/core/static/constants.dart';
 
 import 'logger_utility.dart';
 

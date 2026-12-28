@@ -15,12 +15,12 @@
 // only need to update the service locator itself. This centralization reduces
 // code changes and minimizes potential errors.
 import 'package:get_it/get_it.dart';
-import 'package:initial_project/core/base/base_presenter.dart';
-import 'package:initial_project/core/di/setup/service_setup.dart';
-import 'package:initial_project/features/app_management/di/app_management_di.dart';
-import 'package:initial_project/features/home/di/home_di.dart';
-import 'package:initial_project/features/main/di/main_di.dart';
-import 'package:initial_project/features/onboarding/di/onboarding_di.dart';
+import 'package:flutter_seed/core/base/base_presenter.dart';
+import 'package:flutter_seed/core/di/setup/service_setup.dart';
+import 'package:flutter_seed/features/app_management/di/app_management_di.dart';
+import 'package:flutter_seed/features/home/di/home_di.dart';
+import 'package:flutter_seed/features/main/di/main_di.dart';
+import 'package:flutter_seed/features/onboarding/di/onboarding_di.dart';
 
 final GetIt _serviceLocator = GetIt.instance;
 

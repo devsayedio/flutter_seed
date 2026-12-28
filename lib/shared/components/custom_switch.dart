@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/utility/extensions.dart';
+import 'package:flutter_seed/core/utility/extensions.dart';
 
 class CustomSwitch extends StatelessWidget {
   final bool value;

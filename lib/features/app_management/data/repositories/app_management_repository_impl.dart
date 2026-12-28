@@ -1,6 +1,6 @@
-import 'package:initial_project/core/utility/trial_utility.dart';
-import 'package:initial_project/features/app_management/data/datasource/app_management_local_data_source.dart';
-import 'package:initial_project/features/app_management/domain/repositories/app_management_repository.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
+import 'package:flutter_seed/features/app_management/data/datasource/app_management_local_data_source.dart';
+import 'package:flutter_seed/features/app_management/domain/repositories/app_management_repository.dart';
 
 class AppManagementRepositoryImpl implements AppManagementRepository {
   AppManagementRepositoryImpl(this._appManagementLocalDataSource);

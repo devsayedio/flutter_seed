@@ -9,6 +9,6 @@ export 'base_entity.dart';
 export 'base_presenter.dart';
 export 'package:fpdart/src/either.dart';
 export 'package:flutter/material.dart';
-export 'package:initial_project/core/utility/logger_utility.dart';
+export 'package:flutter_seed/core/utility/logger_utility.dart';
 export 'package:fpdart/src/extension/option_extension.dart';
-export 'package:initial_project/core/services/error_message_handler.dart';
+export 'package:flutter_seed/core/services/error_message_handler.dart';

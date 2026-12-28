@@ -1,4 +1,4 @@
-import 'package:initial_project/core/base/base_ui_state.dart';
+import 'package:flutter_seed/core/base/base_ui_state.dart';
 
 class OnboardingUiState extends BaseUiState {
   const OnboardingUiState({

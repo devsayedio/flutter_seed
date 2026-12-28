@@ -1,11 +1,11 @@
 import 'dart:io';
 
-import 'package:initial_project/core/services/throttle_service.dart';
-import 'package:initial_project/core/static/constants.dart';
-import 'package:initial_project/core/utility/logger_utility.dart';
-import 'package:initial_project/core/utility/navigation_helpers.dart';
-import 'package:initial_project/core/utility/number_utility.dart';
-import 'package:initial_project/core/utility/trial_utility.dart';
+import 'package:flutter_seed/core/services/throttle_service.dart';
+import 'package:flutter_seed/core/static/constants.dart';
+import 'package:flutter_seed/core/utility/logger_utility.dart';
+import 'package:flutter_seed/core/utility/navigation_helpers.dart';
+import 'package:flutter_seed/core/utility/number_utility.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 const String _fileName = "launcher_service.dart";

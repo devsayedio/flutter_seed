@@ -1,4 +1,4 @@
-import 'package:initial_project/core/base/base_entity.dart';
+import 'package:flutter_seed/core/base/base_entity.dart';
 
 class OnboardingContentEntity extends BaseEntity {
   const OnboardingContentEntity({

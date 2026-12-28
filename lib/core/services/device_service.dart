@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:device_info_plus/device_info_plus.dart';
-import 'package:initial_project/core/utility/trial_utility.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
 
 /// Retrieves the device information asynchronously.
 ///

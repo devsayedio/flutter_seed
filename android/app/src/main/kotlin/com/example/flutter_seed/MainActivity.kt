@@ -1,4 +1,4 @@
-package com.example.initial_project
+package com.example.flutter_seed
 
 import io.flutter.embedding.android.FlutterActivity
 

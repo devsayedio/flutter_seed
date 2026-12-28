@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
-import 'package:initial_project/core/config/app_theme_color.dart';
-import 'package:initial_project/core/utility/logger_utility.dart';
+import 'package:flutter_seed/core/config/app_theme_color.dart';
+import 'package:flutter_seed/core/utility/logger_utility.dart';
 
 extension ContextExtensions on BuildContext {
   Future<T?> navigatorPush<T>(Widget page) async {

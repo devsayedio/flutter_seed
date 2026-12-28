@@ -1,4 +1,4 @@
-# initial_project
+# Flutter Seed
 
 A new Flutter project.
 

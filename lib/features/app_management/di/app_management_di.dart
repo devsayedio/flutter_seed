@@ -1,11 +1,11 @@
-import 'package:initial_project/core/base/base_presenter.dart';
-import 'package:initial_project/core/di/service_locator.dart';
-import 'package:initial_project/features/app_management/data/datasource/app_management_local_data_source.dart';
-import 'package:initial_project/features/app_management/data/repositories/app_management_repository_impl.dart';
-import 'package:initial_project/features/app_management/domain/repositories/app_management_repository.dart';
-import 'package:initial_project/features/app_management/domain/usecase/determine_first_run_use_case.dart';
-import 'package:initial_project/features/app_management/domain/usecase/save_first_time_use_case.dart';
-import 'package:initial_project/features/app_management/presentation/presenter/app_management_presenter.dart';
+import 'package:flutter_seed/core/base/base_presenter.dart';
+import 'package:flutter_seed/core/di/service_locator.dart';
+import 'package:flutter_seed/features/app_management/data/datasource/app_management_local_data_source.dart';
+import 'package:flutter_seed/features/app_management/data/repositories/app_management_repository_impl.dart';
+import 'package:flutter_seed/features/app_management/domain/repositories/app_management_repository.dart';
+import 'package:flutter_seed/features/app_management/domain/usecase/determine_first_run_use_case.dart';
+import 'package:flutter_seed/features/app_management/domain/usecase/save_first_time_use_case.dart';
+import 'package:flutter_seed/features/app_management/presentation/presenter/app_management_presenter.dart';
 
 import 'package:get_it/get_it.dart';
 

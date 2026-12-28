@@ -1,6 +1,6 @@
-import 'package:initial_project/core/base/base_presenter.dart';
-import 'package:initial_project/core/utility/navigation_helpers.dart';
-import 'package:initial_project/features/home/presentation/presenter/home_ui_state.dart';
+import 'package:flutter_seed/core/base/base_presenter.dart';
+import 'package:flutter_seed/core/utility/navigation_helpers.dart';
+import 'package:flutter_seed/features/home/presentation/presenter/home_ui_state.dart';
 
 class HomePresenter extends BasePresenter<HomeUiState> {
   final Obs<HomeUiState> uiState = Obs<HomeUiState>(HomeUiState.empty());

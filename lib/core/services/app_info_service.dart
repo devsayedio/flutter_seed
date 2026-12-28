@@ -1,4 +1,4 @@
-import 'package:initial_project/core/utility/utility_export.dart';
+import 'package:flutter_seed/core/utility/utility_export.dart';
 
 String? _currentAppVersion;
 Future<String> get currentAppVersion async {

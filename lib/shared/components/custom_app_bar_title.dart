@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/config/app_screen.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
 
 class CustomAppBarTitle extends StatelessWidget {
   const CustomAppBarTitle({super.key, required this.title});

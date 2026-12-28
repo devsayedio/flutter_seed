@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:initial_project/core/base/base_presenter.dart';
-import 'package:initial_project/core/base/base_ui_state.dart';
-import 'package:initial_project/core/utility/logger_utility.dart';
-import 'package:initial_project/core/utility/navigation_helpers.dart';
-import 'package:initial_project/core/utility/trial_utility.dart';
+import 'package:flutter_seed/core/base/base_presenter.dart';
+import 'package:flutter_seed/core/base/base_ui_state.dart';
+import 'package:flutter_seed/core/utility/logger_utility.dart';
+import 'package:flutter_seed/core/utility/navigation_helpers.dart';
+import 'package:flutter_seed/core/utility/trial_utility.dart';
 
 class UiHelper {
   UiHelper._();

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/config/app_screen.dart';
-import 'package:initial_project/core/static/ui_const.dart';
-import 'package:initial_project/core/utility/extensions.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
+import 'package:flutter_seed/core/static/ui_const.dart';
+import 'package:flutter_seed/core/utility/extensions.dart';
 
 class CustomTextInputField extends StatelessWidget {
   const CustomTextInputField({

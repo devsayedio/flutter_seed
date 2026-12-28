@@ -1,6 +1,6 @@
 {
-    "name": "initial_project",
-    "short_name": "initial_project",
+    "name": "Flutter Seed",
+    "short_name": "Flutter Seed",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

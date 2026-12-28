@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/external_libs/loading_animation/draw_arc.dart';
+import 'package:flutter_seed/core/external_libs/loading_animation/draw_arc.dart';
 
 class InkDropLoading extends StatefulWidget {
   const InkDropLoading({

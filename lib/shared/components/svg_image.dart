@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:initial_project/core/config/app_screen.dart';
-import 'package:initial_project/core/utility/color_utility.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
+import 'package:flutter_seed/core/utility/color_utility.dart';
 
 class SvgImage extends StatelessWidget {
   const SvgImage(

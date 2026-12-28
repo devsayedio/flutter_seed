@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/config/app_screen.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
 
 SizedBox gapH2 = SizedBox(height: twoPx);
 SizedBox gapH3 = SizedBox(height: threePx);

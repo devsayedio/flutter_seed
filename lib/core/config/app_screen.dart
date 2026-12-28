@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/utility/logger_utility.dart';
-import 'package:initial_project/initial_app.dart';
+import 'package:flutter_seed/core/utility/logger_utility.dart';
+import 'package:flutter_seed/flutter_seed_app.dart';
 
 /// Utility class for retrieving the screen dimensions of the device.
 ///
@@ -52,7 +52,7 @@ class AppScreen {
   static double? _width;
   static double? _height;
 
-  static Size get _size => MediaQuery.sizeOf(InitialApp.globalContext);
+  static Size get _size => MediaQuery.sizeOf(FlutterSeedApp.globalContext);
 
   static double get width {
     _width ??= _size.width;
@@ -68,7 +68,7 @@ class AppScreen {
     if (_width! < 10 || _height! < 10) {
       logErrorStatic(
         'AppScreen size not initialized. Please initialize AppScreen and try again.',
-        "InitialApp",
+        "FlutterSeedApp",
       );
       _width = null;
       _height = null;

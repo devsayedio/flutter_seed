@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/external_libs/lru_map/lru_map.dart';
+import 'package:flutter_seed/core/external_libs/lru_map/lru_map.dart';
 
 import 'trial_utility.dart';
 

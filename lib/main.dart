@@ -1,15 +1,15 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import 'package:initial_project/core/di/service_locator.dart';
+import 'package:flutter_seed/core/di/service_locator.dart';
 
-import 'package:initial_project/features/app_management/domain/usecase/determine_first_run_use_case.dart';
-import 'package:initial_project/initial_app.dart';
+import 'package:flutter_seed/features/app_management/domain/usecase/determine_first_run_use_case.dart';
+import 'package:flutter_seed/flutter_seed_app.dart';
 
 Future<void> main() async {
   runZonedGuarded<Future<void>>(() async {
     WidgetsFlutterBinding.ensureInitialized();
     await _initializeApp();
-    runApp(InitialApp(isFirstRun: await _checkFirstRun()));
+    runApp(FlutterSeedApp(isFirstRun: await _checkFirstRun()));
   }, (error, stackTrace) => (error, stackTrace, fatal: true));
 }
 

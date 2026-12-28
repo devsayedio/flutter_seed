@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
-import 'package:initial_project/core/config/app_screen.dart';
-import 'package:initial_project/core/config/themes.dart';
-import 'package:initial_project/features/home/presentation/ui/home_page.dart';
+import 'package:flutter_seed/core/config/app_screen.dart';
+import 'package:flutter_seed/core/config/themes.dart';
+import 'package:flutter_seed/features/home/presentation/ui/home_page.dart';
 import 'package:responsive_sizer/responsive_sizer.dart';
 
-class InitialApp extends StatelessWidget {
-  const InitialApp({super.key, required this.isFirstRun});
+class FlutterSeedApp extends StatelessWidget {
+  const FlutterSeedApp({super.key, required this.isFirstRun});
 
   final bool isFirstRun;
 
@@ -31,7 +31,7 @@ class InitialApp extends StatelessWidget {
           onReady: () => AppScreen.setUp(context),
           debugShowCheckedModeBanner: false,
           theme: AappTheme.lightTheme,
-          title: 'Initial Project',
+          title: 'Flutter Seed',
           // home: isFirstRun ? OnboardingPage() : MainPage(),
           home: HomePage(),
         );
