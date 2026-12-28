@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_seed/shared/components/error_widgets/custom_error_widget.dart';
 
 class ErrorWidgetClass extends StatelessWidget {

@@ -2,7 +2,6 @@ import 'dart:async';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:flutter_seed/core/utility/logger_utility.dart';
 import 'package:flutter_seed/core/utility/trial_utility.dart';
 import 'package:synchronized/synchronized.dart';
 
@@ -24,15 +23,15 @@ import 'package:synchronized/synchronized.dart';
 /// Overall, separating Firebase code into its own class can help make our app
 /// more future-proof and adaptable to changing needs.
 class BackendAsAService {
-  BackendAsAService() {
-    // _initAnalytics();
+  BackendAsAService({bool enableAnalytics = false}) {
+    if (enableAnalytics) _initAnalytics();
   }
   late final FirebaseAnalytics _analytics = FirebaseAnalytics.instance;
   late final FirebaseFirestore _fireStore = FirebaseFirestore.instance;
   late final FirebaseMessaging _messaging = FirebaseMessaging.instance;
 
   final Lock _listenToDeviceTokenLock = Lock();
-  String? _inMemoryDeviceToken;
+  StreamSubscription<String>? _tokenSubscription;
 
   static const String noticeCollection = 'notice';
   static const String noticeDoc = 'notice-bn';
@@ -88,18 +87,10 @@ class BackendAsAService {
   Future<void> _listenToDeviceToken({
     required void Function(String) onTokenFound,
   }) async {
-    // prevents this function to be called multiple times in short period
     await _listenToDeviceTokenLock.synchronized(() async {
-      catchFutureOrVoid(() async {
-        _inMemoryDeviceToken ??= await _messaging.getToken();
-        logDebug("Device token refreshed -> $_inMemoryDeviceToken");
-        if (_inMemoryDeviceToken != null) onTokenFound(_inMemoryDeviceToken!);
-
-        _messaging.onTokenRefresh.listen((String? token) {
-          logDebug("Device token refreshed -> $token");
-          if (token != null) onTokenFound(token);
-        });
-      });
+      await _tokenSubscription?.cancel();
+      _tokenSubscription = _messaging.onRegistered.listen(onTokenFound);
+      await _messaging.register();
     });
   }
 }

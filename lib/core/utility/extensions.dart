@@ -1,6 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_seed/core/config/app_theme_color.dart';
 import 'package:flutter_seed/core/utility/logger_utility.dart';
 
@@ -11,7 +10,7 @@ extension ContextExtensions on BuildContext {
       final CupertinoPageRoute<T> route = CupertinoPageRoute<T>(
         builder: (context) => page,
       );
-      return Navigator.push<T>(this, route);
+      return await Navigator.push<T>(this, route);
     } catch (e) {
       logError('Failed to navigate to ${e.runtimeType} -> $e');
       return null;
@@ -24,7 +23,7 @@ extension ContextExtensions on BuildContext {
       final CupertinoPageRoute<T> route = CupertinoPageRoute<T>(
         builder: (context) => page,
       );
-      return Navigator.pushReplacement(this, route);
+      return await Navigator.pushReplacement(this, route);
     } catch (e) {
       logError('Failed to navigate to ${e.runtimeType} -> $e');
       return null;
@@ -32,8 +31,10 @@ extension ContextExtensions on BuildContext {
   }
 
   Future<T?> showBottomSheetLegacy<T>(Widget bottomSheet) async {
-    return Get.bottomSheet<T>(
-      bottomSheet,
+    if (!mounted) return null;
+    return showModalBottomSheet<T>(
+      context: this,
+      builder: (_) => bottomSheet,
       isScrollControlled: true,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.only(

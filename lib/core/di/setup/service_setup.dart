@@ -15,7 +15,9 @@ class ServiceSetup implements SetupModule {
 
   @override
   Future<void> setup() async {
-    // await _setUpFirebaseServices();
+    if (const bool.fromEnvironment('ENABLE_FIREBASE')) {
+      await _setUpFirebaseServices();
+    }
     _serviceLocator
       ..registerLazySingleton<ErrorMessageHandler>(ErrorMessageHandlerImpl.new)
       ..registerLazySingleton<BackendAsAService>(BackendAsAService.new)

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/route_manager.dart';
 import 'package:flutter_seed/core/config/app_screen.dart';
 import 'package:flutter_seed/core/config/themes.dart';
@@ -11,7 +11,7 @@ class FlutterSeedApp extends StatelessWidget {
   final bool isFirstRun;
 
   static final GlobalKey<NavigatorState> navigatorKey =
-      GlobalKey<NavigatorState>();
+      Get.key;
 
   static BuildContext get globalContext =>
       navigatorKey.currentContext ?? Get.context!;
@@ -20,15 +20,15 @@ class FlutterSeedApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return ResponsiveSizer(
       builder: (context, orientation, deviceType) {
-        return GetMaterialApp(
+        AppScreen.setUp(context);
+        return MaterialApp(
+          navigatorObservers: [GetObserver()],
           navigatorKey: navigatorKey,
           builder: (context, child) {
             return Overlay(
               initialEntries: [OverlayEntry(builder: (context) => child!)],
             );
           },
-          onInit: () => AppScreen.setUp(context),
-          onReady: () => AppScreen.setUp(context),
           debugShowCheckedModeBanner: false,
           theme: AappTheme.lightTheme,
           title: 'Flutter Seed',

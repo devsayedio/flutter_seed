@@ -1,5 +1,5 @@
 // toast_utility.dart
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:get/get.dart';
 import 'custom_toast.dart';
 import 'debouncer.dart';

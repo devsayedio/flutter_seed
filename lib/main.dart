@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_seed/core/di/service_locator.dart';
 
 import 'package:flutter_seed/features/app_management/domain/usecase/determine_first_run_use_case.dart';

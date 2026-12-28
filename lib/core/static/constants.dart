@@ -1,5 +1,5 @@
 import 'dart:ui';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const String packageName = "com.example.flutter_seed";
 const String appStoreAppId = "1324615850";
